@@ -1,0 +1,23 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Custom Scrollbar Hiding */
+.scrollbar-hide::-webkit-scrollbar {
+    display: none;
+}
+.scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+}
+
+/* --- THE FIX IS HERE --- */
+html {
+    scroll-behavior: smooth;
+    /* Navbar is 80px (h-20). We add 20px extra space. */
+    scroll-padding-top: 140px; 
+}
+
+body {
+    overflow-x: hidden; /* Prevents accidental horizontal scroll */
+}
