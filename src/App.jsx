@@ -165,7 +165,7 @@ export default function App() {
       <nav className={`fixed w-full z-50 backdrop-blur-xl border-b transition-all duration-300 ${darkMode ? 'bg-black/80 border-white/10' : 'bg-white/80 border-gray-200'}`}>
         <div className="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
           <div className="text-2xl font-bold font-mono tracking-tighter">
-            <span className="text-[#00ff9d]">&lt;ONS23 /&gt;</span>
+            <span className="text-[#00ff9d]">&lt;ONS23&gt;</span>
           </div>
 
           <div className="flex items-center gap-8">
@@ -199,7 +199,7 @@ export default function App() {
               
               {/* FIXED: Name is now nowrap (1 line) and font size adjusts for mobile */}
               <h1 className="text-4xl md:text-7xl font-extrabold leading-tight tracking-tight">
-                Hi, I'm <br/>
+                Hi, I'm<br/>
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00ff9d] to-cyan-500 whitespace-nowrap">
                   O Nithin Sai Balaji
                 </span>
@@ -211,7 +211,7 @@ export default function App() {
 
               <p className={`text-xl mt-6 max-w-lg mx-auto md:mx-0 leading-relaxed ${darkMode ? 'text-gray-400' : 'text-gray-600'}`}>
                 Transforming raw data into actionable intelligence. 
-                Specializing in Hybrid Deep Learning, GenAI, and solving real-world problems.
+                Specializing in Machine Learning, Deep Learning, GenAI, and solving real-world problems.
               </p>
             </motion.div>
 

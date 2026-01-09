@@ -12,7 +12,7 @@ const skillCategories = [
   {
     title: "Data Science & Analysis",
     icon: <LineChart className="text-[#00ff9d]" />,
-    skills: ["Pandas", "NumPy", "Matplotlib", "Seaborn", "Power BI", "Hypothesis Testing", "EDA"]
+    skills: ["Pandas", "NumPy", "Matplotlib", "Seaborn", "Power BI", "Excel", "Hypothesis Testing", "EDA"]
   },
   {
     title: "Machine Learning & AI",
@@ -22,12 +22,12 @@ const skillCategories = [
   {
     title: "Cloud & DevOps",
     icon: <Cloud className="text-[#00ff9d]" />,
-    skills: ["AWS (EC2, S3, RDS, Lambda, VPC)", "Docker"]
+    skills: ["AWS (IAM, EC2, S3, RDS, Lambda, VPC, Route53)", "Docker", "Databricks"]
   },
   {
     title: "Tools & Frameworks",
     icon: <Terminal className="text-[#00ff9d]" />,
-    skills: ["Git & GitHub", "VS Code", "Google Colab", "Streamlit"]
+    skills: ["Git & GitHub", "VS Code", "Google Colab", "Streamlit", "Jira"]
   },
   {
     title: "Operating System",
