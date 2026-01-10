@@ -16,11 +16,9 @@ export default function App() {
   
   // --- FORCE SCROLL TO TOP ON REFRESH ---
   useEffect(() => {
-    // 1. Disable browser's automatic scroll restoration
     if ('scrollRestoration' in history) {
       history.scrollRestoration = 'manual';
     }
-    // 2. Scroll to top immediately
     window.scrollTo(0, 0);
   }, []);
 
@@ -186,8 +184,8 @@ export default function App() {
         />
       </nav>
 
-      {/* --- HERO SECTION --- */}
-      <section className="relative z-10 min-h-screen flex items-center justify-center pt-20 px-6">
+      {/* --- HERO SECTION (FIXED FOR MOBILE & GAP) --- */}
+      <section className="relative z-10 flex flex-col md:flex-row md:items-center justify-center pt-32 pb-12 md:pt-48 md:pb-24 px-6">
         <div className="max-w-7xl w-full mx-auto grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
           
           <div className="space-y-8 text-center md:text-left order-2 md:order-1">
@@ -197,7 +195,6 @@ export default function App() {
                 Welcome to my Portfolio Website
               </div>
               
-              {/* FIXED: Name is now nowrap (1 line) and font size adjusts for mobile */}
               <h1 className="text-4xl md:text-7xl font-extrabold leading-tight tracking-tight">
                 Hi, I'm<br/>
                 <span className="text-transparent bg-clip-text bg-gradient-to-r from-[#00ff9d] to-cyan-500 whitespace-nowrap">
